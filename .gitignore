@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+uploads/
+separated/
+packages/
+zips/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.zip
+*.pt
+*.pth
