@@ -1,0 +1,7 @@
+# Install the CUDA PyTorch pair first (see README).
+numpy==1.26.4
+demucs==4.0.1
+gradio==4.44.1
+huggingface-hub<1.0
+librosa==0.10.2.post1
+soundfile==0.12.1
